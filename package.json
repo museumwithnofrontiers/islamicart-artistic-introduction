@@ -15,7 +15,7 @@
     "namespace": "artisticIntroduction"
   },
   "dependencies": {
-    "@museumwnf/islamicart-artistic-introduction-data": "^1.0.12",
+    "@museumwnf/islamicart-artistic-introduction-data": "^1.0.13",
     "@museumwnf/viewer-core": "^2.29.0",
     "@museumwnf/viewer-i18n": "^7.0.0",
     "@museumwnf/viewer-layout": "^3.87.0",
